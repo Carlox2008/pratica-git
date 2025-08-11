@@ -1,0 +1,1 @@
+oque aprendi sobre o Git foi poder utilizar e entender como funcionava pra criar pastas, arquivos, adicionar, verificar e excluir mensagens de texto através de comandos do Git, e tbm, como transferir esses dados para o GitHub
