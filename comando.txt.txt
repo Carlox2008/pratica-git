@@ -1,5 +1,5 @@
-git -v
-git config --global user.name "seu nome"
-git config --global user.email "seu email"
-mkdir nome-da-pasta
-cd nome-da-pasta
+git -v: retorna a versão do git (útil para ver se o computador tem git instalado)
+git config --global user.name "seu nome": configura o nome do usuário que ira fazer commits
+git config --global user.email "seu email": configura o endereço de email que ira fazer os commits
+mkdir nome-da-pasta: Crie uma pasta no repositório que está o terminal
+cd nome-da-pasta: navega dentro da pasta
