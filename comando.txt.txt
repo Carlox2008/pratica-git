@@ -1,0 +1,5 @@
+git -v
+git config --global user.name "seu nome"
+git config --global user.email "seu email"
+mkdir nome-da-pasta
+cd nome-da-pasta
